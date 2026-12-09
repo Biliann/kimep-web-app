@@ -1,4 +1,4 @@
-# KIMEP Pathway — Phase 1
+# KIMEP Pathway Research project
 
 An independent admissions information website for prospective undergraduate students. The program catalog covers Information Systems, Finance, Management and International Law. This is a student project, not an official KIMEP University service.
 
