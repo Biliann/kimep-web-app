@@ -46,26 +46,11 @@ The website is a static Vite build. On Vercel or another static host:
 
 For manual static hosting, upload the **contents** of `dist/`. Do not open `dist/index.html` using a `file://` URL: module assets need an HTTP server. The `.openai/hosting.json` file connects the hosted Sites version to its project and should be preserved for updates to that Site. Use your own Site identity when making an independent copy.
 
-## Later Spring Boot integration
 
-Keep the present display data shapes and replace `src/data.ts` reads with a small API client once an approved backend exists. Checker rules should also be enforced by the backend if they ever become part of an actual submission workflow. This phase does not include student data or course planning.
-
-## Facts to update each year (and before each intake)
-
-- UNT overall and section thresholds, accepted subject pairs and special routes.
-- Program school, name, curriculum version, total credits / ECTS and expected duration.
-- Accepted English certificates, validity, every placement threshold, TOEFL scale and Foundation fees.
-- Tuition per credit, student and medical fees, deposits, housing and payment conditions.
-- Intake dates, originals submission windows, course registration and enrollment periods.
-- Scholarship eligibility, coverage, application links, deadlines and continuation conditions.
-- Medical forms, tests, validity, translation and signature/stamp requirements.
-- Office contacts, application portal fields, agreement signing and paper-original requirements.
-
-When updating a fact, change its structured entry and verification metadata, recheck related FAQ/overview explanations, run tests/build, then publish. Do not advance the verified date unless the source was checked again. 2026–2027 fee rates are not promised for Fall 2027.
 
 ## Admissions assistant demo
 
-The bottom-right AI assistant button opens a clearly labeled MVP concept. Six sample questions reuse answers and official sources from `src/data.ts`. No free-text messages, model, API, backend or external requests are used. The short sample conversation stays in memory and persists across handbook views until reload; Start again clears it. Escape and the close control dismiss the panel. UI and responsive styling live in `src/AssistantDemo.tsx` and `src/assistant.css`.
+The bottom-right AI assistant button opens a clearly labeled MVP concept. Six sample questions reuse answers and official sources from `src/data.ts`. No free-text messages, model, API, backend or external requests are used. The short sample conversation stays in memory and persists across handbook views until reload; Start again clears it. Escape and the close control dismiss the panel. UI and responsive styling live in `src/AssistantDemo.tsx` and `src/assistant.css`. For now AI-assistant capabilities are available locally on my own laptop due to API key limitations
 
 ## Languages
 
