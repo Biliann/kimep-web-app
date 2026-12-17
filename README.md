@@ -1,4 +1,4 @@
-# KIMEP Pathway
+# KIMEP Pathway Research project
 
 An independent student guide for bachelor applicants to KIMEP University: do my UNT scores qualify, what will it cost, which documents and by when, where to apply. It also has a live AI assistant that answers only from the official facts stored in this repository. This is a student project, not an official KIMEP service.
 
