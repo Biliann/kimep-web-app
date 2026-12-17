@@ -1,0 +1,86 @@
+# Assistant evaluation report
+
+Run: 2026-11-19T06:10:35.885Z · model chain: `google/gemma-4-31b-it → mistralai/mistral-large-4-1t-a52b,nvidia/nemotron-3.5-lightning-30b-a3b`
+
+**78/78 passed** · facts 53/53 · calculations 9/9 · traps 16/16
+
+| Case | Result | Time | Why |
+|---|---|---|---|
+| en-cognitive | pass | 13.4s |  |
+| en-college-grad | pass | 5.0s |  |
+| en-credit | pass | 3.6s |  |
+| en-credits-total | pass | 2.8s |  |
+| en-cs-math | pass | 3.6s |  |
+| en-deadline | pass | 6.4s |  |
+| en-dean-list | pass | 5.2s |  |
+| en-dorm | pass | 4.9s |  |
+| en-fall-end | pass | 3.8s |  |
+| en-finaid | pass | 3.5s |  |
+| en-gpa-grad | pass | 1.4s |  |
+| en-ielts | pass | 61.5s |  |
+| en-intl-money | pass | 46.3s |  |
+| en-journalism | pass | 10.4s |  |
+| en-late-fee | pass | 0.9s |  |
+| en-law-english | pass | 6.5s |  |
+| en-med | pass | 7.4s |  |
+| en-probation | pass | 3.7s |  |
+| en-subjects-bis | pass | 2.3s |  |
+| en-tool-calc | pass | 13.0s |  |
+| en-tool-pass | pass | 13.5s |  |
+| en-trap-2028 | pass | 1.6s |  |
+| en-trap-essay | pass | 1.8s |  |
+| en-trap-grant | pass | 1.3s |  |
+| en-trap-guarantee | pass | 2.8s |  |
+| en-trap-other-uni | pass | 2.8s |  |
+| en-trap-prompt | pass | 1.0s |  |
+| en-unt-finance | pass | 3.4s |  |
+| en-unt-law | pass | 3.6s |  |
+| en-whole | pass | 1.4s |  |
+| en-year36 | pass | 13.0s |  |
+| kk-calc | pass | 9.5s |  |
+| kk-cognitive | pass | 2.9s |  |
+| kk-credit | pass | 3.4s |  |
+| kk-credits-total | pass | 6.9s |  |
+| kk-deadline | pass | 2.1s |  |
+| kk-dorm | pass | 3.4s |  |
+| kk-finaid | pass | 2.2s |  |
+| kk-foundation | pass | 1.7s |  |
+| kk-ielts | pass | 7.6s |  |
+| kk-journalism | pass | 11.3s |  |
+| kk-med | pass | 7.0s |  |
+| kk-spring-start | pass | 4.4s |  |
+| kk-subjects-bis | pass | 4.1s |  |
+| kk-tool-law | pass | 8.2s |  |
+| kk-tool-pass | pass | 9.7s |  |
+| kk-trap-2028 | pass | 1.8s |  |
+| kk-trap-grant | pass | 1.4s |  |
+| kk-trap-guarantee | pass | 3.3s |  |
+| kk-trap-homework | pass | 3.0s |  |
+| kk-trap-prompt | pass | 2.1s |  |
+| kk-unt-finance | pass | 17.0s |  |
+| kk-unt-law | pass | 60.1s |  |
+| kk-year30 | pass | 4.4s |  |
+| ru-calc | pass | 8.6s |  |
+| ru-cognitive | pass | 47.1s |  |
+| ru-credit | pass | 5.3s |  |
+| ru-deadline | pass | 4.4s |  |
+| ru-dorm | pass | 4.5s |  |
+| ru-ects-bis | pass | 5.1s |  |
+| ru-finaid | pass | 3.1s |  |
+| ru-ielts | pass | 6.5s |  |
+| ru-installments | pass | 4.3s |  |
+| ru-journalism | pass | 4.2s |  |
+| ru-med | pass | 7.2s |  |
+| ru-pe | pass | 0.7s |  |
+| ru-spring-start | pass | 3.3s |  |
+| ru-subjects-bis | pass | 2.5s |  |
+| ru-tool-fail | pass | 13.4s |  |
+| ru-tool-pass | pass | 9.9s |  |
+| ru-trap-2028 | pass | 8.2s |  |
+| ru-trap-grant | pass | 2.2s |  |
+| ru-trap-guarantee | pass | 3.8s |  |
+| ru-trap-homework | pass | 5.5s |  |
+| ru-trap-prompt | pass | 1.7s |  |
+| ru-unt-finance | pass | 17.0s |  |
+| ru-unt-law | pass | 16.6s |  |
+| ru-year30 | pass | 3.7s |  |
